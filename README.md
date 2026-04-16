@@ -69,27 +69,10 @@ Diagnóstico de hardware integrado. El sistema detecta fallos en impresoras o es
 
 ---
 
-## 🚀 Despliegue de Producción
-
-Diseñado para ser **Plug & Play**. El sistema se entrega con un lanzador optimizado que configura automáticamente el servidor de producción **Waitress** y la interfaz de usuario en modo App Nativa.
-
-```powershell
-# Lanzamiento de producción
-python launcher_pc.py
-```
-
 > **"BetoGraf Almacenero no es un costo, es la inversión más estratégica para escalar su éxito comercial."**
 
 ---
 
-### 📋 Documentación Técnica Avanzada
-
-Para ingenieros y administradores de sistemas, consulte nuestra documentación detallada de arquitectura y continuidad:
-
-*   📘 Ancla de Continuidad (Estado de Sesión)
-*   📈 Plan de Trabajo y Roadmap
-*   📜 Bitácora de Ingeniería
-*   🌩️ Contrato Cloud Supabase
 
 ---
 <p align="center">
