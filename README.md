@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="pos_app/static/img/logo.png" alt="BetoGraf Logo" width="180">
+  <img src="/custom_logo.png" alt="BetoGraf Logo" width="180">
 </p>
 
 <h1 align="center">🚀 BetoGraf Almacenero Elite POS</h1>
